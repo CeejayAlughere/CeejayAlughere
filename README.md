@@ -1,6 +1,27 @@
-# 👨🏽‍💻 About Me:
-🔭 I’m currently working on My Software Development Degree<br>🌱 I’m currently learning Python & Git<br>🏀 I play basketball
+# Hi, I’m Ceejay Alughere 👋🏽
 
+I’m a software development student in South Africa. I've built Android apps with Kotlin and Jetpack Compose, and web applications with C# and PHP.
+
+## Featured project
+
+### [FishTrail](https://github.com/CeejayAlughere/FishTrailApp) · Android fishing logbook
+
+I built FishTrail so anglers can remember what they caught, which bait worked and where to cast again. An angler can log a catch offline, pin the spot on Google Maps and find it later by searching for the species, location or bait.
+
+I used Room to keep catches on the device and Firebase to support sign-in and cloud sync. The part I enjoyed building was the map: anglers can use it to pick a spot while logging a catch, then return to that same pin to see what they caught there.
+
+[Explore the code and screenshots →](https://github.com/CeejayAlughere/FishTrailApp)
+
+## Other projects
+
+| Project | What I worked on |
+| --- | --- |
+| **Home of Hope** | Connected a PHP and MySQL website to an Android app through an API so both platforms could show the same fundraising causes. |
+| **Gift of the Givers** | Built an ASP.NET Core MVC application where donors can view their donation history and employees can manage volunteer records. Used Azure DevOps to automate builds and tests. |
+
+## A little more about me
+
+I’m currently learning Python and getting more comfortable with Git through branches, pull requests and code reviews. Away from the keyboard, I play basketball. 🏀
 
 ## 🌐 Socials:
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:alughereceejay@gmail.com) 
