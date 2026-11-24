@@ -1,6 +1,6 @@
 # Hi, I’m Ceejay Alughere 👋🏽
 
-I’m a software development student in South Africa. I've built Android apps with Kotlin and Jetpack Compose, and web applications with C# and PHP.
+I’m a software development student. I've built Android apps with Kotlin and Jetpack Compose, and web applications with C# and PHP.
 
 ## Featured project
 
