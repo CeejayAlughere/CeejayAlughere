@@ -14,10 +14,9 @@ I used Room to keep catches on the device and Firebase to support sign-in and cl
 
 ## Other projects
 
-| Project | What I worked on |
-| --- | --- |
-| **Home of Hope** | Connected a PHP and MySQL website to an Android app through an API so both platforms could show the same fundraising causes. |
-| **Gift of the Givers** | Built an ASP.NET Core MVC application where donors can view their donation history and employees can manage volunteer records. Used Azure DevOps to automate builds and tests. |
+For **Home of Hope**, I connected the Home of Hope Android app to the project’s PHP and MySQL website through an API. This lets people browse the same fundraising causes on the website and in the app.
+
+For **Gift of the Givers**, I built an ASP.NET Core MVC application where donors can view their donation history and employees can manage volunteer records. I also set up an Azure DevOps pipeline to build the application and run its tests automatically.
 
 ## A little more about me
 
