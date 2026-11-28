@@ -2,8 +2,8 @@
 
 I’m a software development student. I've built Android apps with Kotlin and Jetpack Compose, and web applications with C# and PHP.
 
-## Featured project
-
+## One of my favourite projects
+ 
 ### [FishTrail](https://github.com/CeejayAlughere/FishTrailApp) · Android fishing logbook
 
 I built FishTrail so anglers can remember what they caught, which bait worked and where to cast again. An angler can log a catch offline, pin the spot on Google Maps and find it later by searching for the species, location or bait.
@@ -12,7 +12,7 @@ I used Room to keep catches on the device and Firebase to support sign-in and cl
 
 [Explore the code and screenshots →](https://github.com/CeejayAlughere/FishTrailApp)
 
-## Other projects
+## My other projects
 
 For **Home of Hope**, I connected the Home of Hope Android app to the project’s PHP and MySQL website through an API. This lets people browse the same fundraising causes on the website and in the app.
 
