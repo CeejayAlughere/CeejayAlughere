@@ -1,7 +1,6 @@
 # Hi, I’m Ceejay Alughere 👋🏽
 
-I’m a software development student. I've built Android apps with Kotlin and Jetpack Compose, and web applications with C# and PHP.
-
+I’m a software development student.
 ## One of my favourite projects
  
 ### [FishTrail](https://github.com/CeejayAlughere/FishTrailApp) · Android fishing logbook
